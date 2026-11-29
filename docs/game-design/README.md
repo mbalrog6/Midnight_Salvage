@@ -6,6 +6,7 @@ This index connects the pages that together form the Game Design Document.
 
 ## Design Pages
 
+- [Game Pitch](pitch.md)
 - [Game Overview](overview.md)
 - [Gameplay](gameplay.md)
 - [World and Story](world-and-story.md)
