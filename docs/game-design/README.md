@@ -1,0 +1,19 @@
+# LoadRunner-AI Game Design Document
+
+Status — Draft
+
+This index connects the pages that together form the Game Design Document.
+
+## Design Pages
+
+- [Game Overview](overview.md)
+- [Gameplay](gameplay.md)
+- [World and Story](world-and-story.md)
+- [Levels and Content](levels-and-content.md)
+- [Art and Audio](art-and-audio.md)
+- [Interface and Accessibility](interface-and-accessibility.md)
+- [Scope and Milestones](scope-and-milestones.md)
+
+## Maintaining the Document
+
+Each page covers one design topic. Add a link here when creating a new page, and use relative Markdown links to connect related topics. Mark unresolved decisions as TBD and record cross-cutting questions in [Scope and Milestones](scope-and-milestones.md#open-questions).
