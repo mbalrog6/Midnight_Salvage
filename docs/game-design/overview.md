@@ -28,7 +28,13 @@ Creature behavior, tile reformation, and safe footing must communicate danger cl
 
 ## Target Audience
 
-TBD.
+*Midnight Salvage* targets players who enjoy fast arcade action, improvising under pressure, and improving through repeated attempts. Its strongest appeal is the satisfaction of escaping a dangerous situation through a quick, clever decision.
+
+The recommended audience is teens and adults, roughly ages 12 and up. This age recommendation is provisional, with the eventual content rating depending on creature designs, death presentation, and horror intensity.
+
+- **Primary audience — arcade action and platformer fans.** Relentless pursuit, responsive movement, and narrow escapes reward players who enjoy staying actively engaged.
+- **Secondary audience — action-puzzle fans.** Melting terrain, recovering stolen treasure, and using trapped creatures as footing offer tactical decisions during the chase.
+- **Motivation — mastery and completion.** Collecting every relic gives players a clear objective, while readable failures encourage another attempt.
 
 ## Platforms
 
