@@ -6,7 +6,7 @@ Status — Draft
 
 ## Core Loop
 
-TBD.
+See [Core Loop](core-loop.md) for the minute-by-minute, session, and long-term loops, including the intended player feelings at each step.
 
 ## Player Actions and Controls
 
