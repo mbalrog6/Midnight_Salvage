@@ -6,7 +6,7 @@ Status — Draft
 
 ## Concept
 
-TBD.
+*Midnight Salvage* is a single-player 2D action platformer about a futuristic archaeologist recovering every relic from forgotten outposts while under relentless pursuit. Players improvise escape routes with a melting gun, agile traversal, and trapped creatures that become temporary footing, risking dangerous positions to collect treasure and reveal the exit. Reforming terrain and treasure-stealing creatures keep the chase shifting, while readable threats and responsive controls make each failure a chance to improve. The experience blends suspense with arcade adrenaline, aiming to make every successful escape feel narrowly earned.
 
 ## Design Pillars
 
