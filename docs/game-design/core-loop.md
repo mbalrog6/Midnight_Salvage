@@ -95,6 +95,6 @@ When a creature carrying treasure falls into a melted hole, it immediately drops
 - Decide the initial release’s level count after a representative prototype establishes level duration, difficulty progression, and the effort needed to build and test levels.
 - Tune the automatic retry delay, with approximately one to two seconds as the approved initial target.
 - Tune scanner cooldown, display duration, and interference frequency and causes during prototyping.
-- Design scoring awards separately. Run-start and level-reset score behavior are established above.
+- Scoring awards are defined in [Gameplay](gameplay.md#scoring), with initial values to balance through playtesting. Run-start and level-reset score behavior are established above.
 
 Further implementation details can be developed in [Gameplay](gameplay.md) and [Levels and Content](levels-and-content.md).
