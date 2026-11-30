@@ -38,4 +38,4 @@ The recommended audience is teens and adults, roughly ages 12 and up. This age r
 
 ## Platforms
 
-TBD.
+*Midnight Salvage* will initially release on PC only. Future ports to PlayStation, Nintendo Switch, and Xbox may be considered.
