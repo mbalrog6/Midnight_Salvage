@@ -8,6 +8,10 @@ Status — Draft
 
 *Midnight Salvage* is a single-player 2D action platformer about a futuristic archaeologist recovering every relic from forgotten outposts while under relentless pursuit. Players improvise escape routes with a melting gun, agile traversal, and trapped creatures that become temporary footing, risking dangerous positions to collect treasure and reveal the exit. Reforming terrain and treasure-stealing creatures keep the chase shifting, while readable threats and responsive controls make each failure a chance to improve. The experience blends suspense with arcade adrenaline, aiming to make every successful escape feel narrowly earned.
 
+## Genre
+
+*Midnight Salvage* is a single-player sci-fi 2D platformer blending arcade action with puzzle-solving through terrain manipulation and creature traps. Treasure collection and relentless pursuit drive suspenseful escapes and replayable challenges.
+
 ## Design Pillars
 
 ### 1. Readable Danger, Learnable Failure
