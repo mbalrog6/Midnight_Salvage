@@ -1,4 +1,4 @@
-# LoadRunner-AI Game Design Document
+# Midnight Salvage Game Design Document
 
 Status — Draft
 
