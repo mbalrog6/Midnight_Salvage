@@ -117,16 +117,54 @@ These are initial values for playtesting. Trapping creatures alone awards no poi
 
 ### Runs, Progress, and Game Over
 
-Each new run begins with three lives and zero score. Runs award no extra lives. Remaining lives carry forward after completing a level.
+Each new run begins with zero score and the selected difficulty’s life allowance, five on Easy, three on Standard, or one on Hard. Runs award no extra lives. Remaining lives carry forward after completing a level.
 
-At zero lives, the run ends and the Level Screen opens with Level 1 selected. Players may select any completed level or the next unfinished level to start a new run. Levels follow one continuous numbered sequence, including during replay runs.
+At zero lives, the run ends and the Level Screen opens with Level 1 selected in the same difficulty. Players may select any completed level or the next unfinished level for their chosen difficulty to start a new run. Levels follow one continuous numbered sequence, including during replay runs.
 
 Completed-level progress is saved when the player reaches the exit. Quitting preserves remaining lives, and continuing restarts the current level with its entry score. See [Save and Resume](core-loop.md#save-and-resume) for the full continuation rule.
 
 ### Completing the Game
 
-Successfully exiting the final level awards its completion points, saves its completion, and shows a completion summary with the final run score. The player then returns to Level Select with all levels available. Starting another run begins with three lives and zero score.
+Successfully exiting the final level awards its completion points, saves its completion, and shows a completion summary with the final run score. The player then returns to Level Select with all levels available in the completed difficulty. Starting another run begins with zero score and the chosen difficulty’s life allowance.
 
 ## Challenge and Progression
 
-TBD.
+### Progression Through Mastery
+
+All approved movement abilities, the melting gun, and the scanner are available from the first level. Their capabilities remain consistent throughout progression. Players advance by mastering the toolkit and completing increasingly demanding situations. Completing a level unlocks the next numbered level in the selected difficulty.
+
+### Learning and Challenge Development
+
+Early numbered levels teach the toolkit through short contextual prompts and readable layouts. Introduce a skill in a manageable situation before combining it with pursuit and other skills. All abilities remain available, and normal treasure, scoring, life, and failure rules apply for the chosen difficulty.
+
+Difficulty rises in waves. Clearly introduce a challenge, develop it through combinations, and provide occasional easier levels before escalating again. Easier levels sustain pursuit while giving players room to apply familiar skills.
+
+Later levels increase challenge through route complexity, riskier treasure placement, traversal combinations, and overlapping pursuers. Movement and timing remain consistent within each difficulty so players can apply what they have learned. Readable danger and usable escape opportunities take priority over increased pressure, following the [ranked Design Pillars](overview.md#design-pillars).
+
+### Difficulty Modes
+
+| Mode | Starting lives | Creature speed | Melted-hole lifetime |
+| --- | --- | --- | --- |
+| Easy | 5 | Slower than Standard | Longer than Standard |
+| Standard | 3 | Baseline | Baseline |
+| Hard | 1 | Faster than Standard | Shorter than Standard |
+
+Exact creature speeds and hole lifetimes will be established through playtesting. Each mode retains its timing values across the level sequence. All modes share the same toolkit, objectives, eight-tile safe-fall threshold, score awards, and rule that runs award no extra lives.
+
+### Mode Selection and Saved Progress
+
+Players select difficulty when starting a new run. A new run starts with zero score and that mode’s life allowance. Difficulty remains fixed for the run, including after quitting and continuing.
+
+Each difficulty tracks its own completed-level unlocks. Level Select offers completed levels and the next unfinished level for the selected mode. Game over returns to Level 1 selected in that same mode. Completing the final level makes the full sequence available for replay within that difficulty.
+
+### Practice and Repeated Failure
+
+Players can retry the current challenge, practice completed levels, or start a new run in another difficulty using that mode’s unlocks. The selected mode’s authored challenge persists after repeated deaths. Early contextual teaching prompts support learning within the main level sequence.
+
+Replay supports more confident escapes, better routes, and improved use of traps and treasure recovery. Each replay run follows the same completion, scoring, and life rules as other runs in its selected difficulty.
+
+### Prototype Evaluation
+
+Playtesting should check whether players understand failures, recognize escape opportunities, and apply learned skills to later combinations. Evaluate the introductory levels, challenge peaks, and easier intervals against the intended suspense and arcade pacing.
+
+The initial release’s level count remains deferred until the prototype establishes level duration, difficulty progression, and production effort. Mode-specific creature speeds and hole lifetimes also remain tuning decisions.

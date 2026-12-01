@@ -29,15 +29,15 @@ When a death interrupts the loop, the intended emotional progression is a sharp 
 
 ## Session Loop
 
-A session consists of play across one or more levels and may include multiple runs. Each new run begins with three lives and zero score. A continuing run retains its remaining lives and restarts its current level using that level’s entry score.
+A session consists of play across one or more levels and may include multiple runs. Each new run begins with zero score and the chosen difficulty’s life allowance, five on Easy, three on Standard, or one on Hard. A continuing run retains its selected difficulty and remaining lives and restarts its current level using that level’s entry score.
 
 | Step | What the player does | Intended player feeling |
 | --- | --- | --- |
-| Enter or resume | Start a new run from any completed level or the next unfinished level, or continue a saved run from the beginning of its current level. Recognize the immediate objective and begin moving. | Anticipation and purpose — “Let's see how far I get.” |
+| Enter or resume | Start a new run from any completed level or the next unfinished level in the selected difficulty, or continue a saved run from the beginning of its current level. Recognize the immediate objective and begin moving. | Anticipation and purpose — “Let's see how far I get.” |
 | Attempt and adapt | Repeat the minute-by-minute loop, learning routes and adjusting when creatures disrupt them. | Absorption and escalating confidence — “I'm getting a feel for this.” |
 | Learn from a death | Lose one life, identify the failed decision, and automatically retry after approximately one to two seconds if lives remain. The level and its score gains reset. | Brief frustration followed by resolve — “I know what to change.” |
 | Clear a level | Collect every treasure and reach the revealed exit. Save completion, retain score and remaining lives, and advance to the next numbered level. | Relief and accomplishment — “I earned that escape.” |
-| End a run | After the last life is lost, return to the Level Screen with Level 1 selected. Choose any completed level or the next unfinished level to begin a fresh run with three lives and zero score. | Disappointment followed by choice and resolve — “Start fresh, or tackle that level again?” |
+| End a run | After the last life is lost, return to the Level Screen with Level 1 selected in the same difficulty. Choose a completed level or the next unfinished level in the chosen mode to begin a fresh run with that mode’s life allowance and zero score. | Disappointment followed by choice and resolve — “Start fresh, or tackle that level again?” |
 | Continue or finish the session | Continue playing or quit. Quitting preserves remaining lives and completed levels. Returning restarts the current level with its entry score. | Satisfaction and anticipation — “I can come back and try again.” |
 
 Session length emerges from the player’s available time and attempts. The save, reset, and run rules below define how progress carries between sessions.
@@ -58,7 +58,7 @@ Long-term progression follows one continuous numbered level sequence and mastery
 
 ### Save and Resume
 
-Progress saves automatically when the player collects every treasure and reaches the exit. Completed levels remain unlocked, and advancing beyond the furthest cleared level unlocks the next numbered level.
+Progress saves automatically when the player collects every treasure and reaches the exit. Completed levels remain unlocked within their difficulty, and advancing beyond the furthest cleared level in that difficulty unlocks the next numbered level. Each difficulty tracks its own unlocks, and a continuing run retains its selected difficulty.
 
 Quitting during a level preserves the run’s remaining lives. Continuing restarts that level from its initial state and restores the score recorded when the level was entered. Points earned during the unfinished level are discarded, while lives already lost remain spent.
 
@@ -72,13 +72,13 @@ If lives remain, show a clear death cue and updated life count, then automatical
 
 ### Lives, Game Over, and Level Selection
 
-A new run starts with three lives and zero score. Remaining lives carry forward after completing a level. At zero lives, the run ends and the Level Screen opens with Level 1 selected. Players may select any completed level or the next unfinished level to begin a new run with three lives and zero score.
+A new run starts with zero score and five lives on Easy, three on Standard, or one on Hard. Remaining lives carry forward after completing a level. At zero lives, the run ends and the Level Screen opens with Level 1 selected in the same difficulty. Players may select any completed level or the next unfinished level for their chosen difficulty to begin a new run with that mode’s life allowance and zero score. Difficulty remains fixed for the run.
 
 Levels form one continuous numbered sequence. During a run, completing a level advances to the following numbered level, including when the run began on an earlier completed level.
 
 ### Difficulty Progression
 
-Difficulty rises in waves. Introduce a new challenge in a readable situation, develop it through combinations of routes, creatures, and treasure placement, then provide occasional easier levels before escalating again. Easier levels still sustain pursuit while giving players room to apply what they have learned. Readability and usable escape opportunities take priority over added pressure.
+Difficulty rises in waves. Introduce a new challenge in a readable situation, develop it through combinations of routes, creatures, and treasure placement, then provide occasional easier levels before escalating again. Easier levels still sustain pursuit while giving players room to apply what they have learned. Readability and usable escape opportunities take priority over added pressure. See [Challenge and Progression](gameplay.md#challenge-and-progression) for learning, difficulty modes, and mode-specific unlocks.
 
 ### Scanner
 
