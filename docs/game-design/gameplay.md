@@ -107,13 +107,23 @@ A trapped carrier immediately drops its treasure onto the safe surface above its
 
 ### Scoring
 
-| Event | Points | Award rule |
+| Event | Base points | Award rule |
 | --- | --- | --- |
 | Collect a treasure | 100 | Award once when the player collects that treasure during the attempt. |
 | Recover a treasure previously carried by a creature | +50 | Add once to that treasure's pickup value if any creature carried it at least once during the current attempt. |
 | Complete a level | 500 | Award once when the living player crosses the revealed exit. |
 
-These are initial values for playtesting. Trapping creatures alone awards no points. Multiple instances of carrying or reclaiming the same treasure do not multiply its recovery bonus. Resetting the level clears each treasure's carried-history flag and discards points earned during the failed attempt. Completing a level retains its earned score as the player enters the next level.
+Each award is multiplied by the run's selected difficulty multiplier. The initial multipliers are Easy ×0.5, Standard ×1, and Hard ×2, rewarding completion of the same objectives on harder difficulties. Apply the multiplier once when awarding points, including the treasure recovery bonus and level-completion award.
+
+| Difficulty | Multiplier | Treasure | Recovery bonus | Level completion |
+| --- | --- | --- | --- | --- |
+| Easy | ×0.5 | 50 | +25 | 250 |
+| Standard | ×1 | 100 | +50 | 500 |
+| Hard | ×2 | 200 | +100 | 1,000 |
+
+For example, collecting a treasure previously carried by a creature awards 75 points on Easy, 150 on Standard, or 300 on Hard. Difficulty remains fixed for the run, including after quitting and continuing, so its multiplier also remains fixed. Saved scores already include the multiplier and are restored directly when restarting or continuing a level.
+
+Base values and multipliers are initial values for playtesting. Trapping creatures alone awards no points. Multiple instances of carrying or reclaiming the same treasure award its recovery bonus only once. Resetting the level clears each treasure's carried-history flag and discards points earned during the failed attempt. Completing a level retains its earned score as the player enters the next level.
 
 ### Runs, Progress, and Game Over
 
@@ -143,13 +153,13 @@ Later levels increase challenge through route complexity, riskier treasure place
 
 ### Difficulty Modes
 
-| Mode | Starting lives | Creature speed | Melted-hole lifetime |
-| --- | --- | --- | --- |
-| Easy | 5 | Slower than Standard | Longer than Standard |
-| Standard | 3 | Baseline | Baseline |
-| Hard | 1 | Faster than Standard | Shorter than Standard |
+| Mode | Starting lives | Creature speed | Melted-hole lifetime | Score multiplier |
+| --- | --- | --- | --- | --- |
+| Easy | 5 | Slower than Standard | Longer than Standard | ×0.5 |
+| Standard | 3 | Baseline | Baseline | ×1 |
+| Hard | 1 | Faster than Standard | Shorter than Standard | ×2 |
 
-Exact creature speeds and hole lifetimes will be established through playtesting. Each mode retains its timing values across the level sequence. All modes share the same toolkit, objectives, eight-tile safe-fall threshold, score awards, and rule that runs award no extra lives.
+Exact creature speeds and hole lifetimes will be established through playtesting. Each mode retains its timing values across the level sequence. All modes share the same toolkit, objectives, eight-tile safe-fall threshold, base scoring events, and rule that runs award no extra lives. Score awards use the mode's multiplier as defined in [Scoring](#scoring).
 
 ### Mode Selection and Saved Progress
 
