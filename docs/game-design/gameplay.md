@@ -37,7 +37,7 @@ If both melt actions are pressed simultaneously while the player is moving horiz
 
 ### Scanner
 
-Scan is a dedicated action that can be activated while moving. A pulse reports remaining treasure locations, including treasure carried by creatures, and starts the scanner cooldown. Interference produces a clearly signaled failed reading and uses the same cooldown. Scan readiness is clearly indicated. See the [approved scanner rules](core-loop.md#scanner) for details.
+Scan is a dedicated action that can be activated while moving. A successful pulse reports remaining treasure locations and highlights creatures carrying concealed treasure when the ping reaches them. The carrier highlight is the only direct confirmation of a concealed treasure before it is dropped. Each pulse starts the scanner cooldown. Interference produces a clearly signaled failed reading with no carrier highlights and uses the same cooldown. Scan readiness is clearly indicated. See the [approved scanner rules](core-loop.md#scanner) for details.
 
 ### Automatic Interactions
 
@@ -101,9 +101,9 @@ If the player occupies a tile's space when it reforms, the tile pushes the playe
 
 ### Creatures, Traps, and Treasure Recovery
 
-Each creature can carry at most one treasure. Falling into a melted hole traps the creature until the tile reforms and releases it above the restored surface. One trapped creature fills the hole and provides a crossing surface for the player and other creatures. Creatures crossing the top remain active.
+Each creature can carry at most one treasure. On pickup, the treasure disappears from view and remains concealed while carried. A successful scanner ping highlights the carrier when the pulse reaches it. Falling into a melted hole traps the creature until the tile reforms and releases it above the restored surface. One trapped creature fills the hole and provides a crossing surface for the player and other creatures. Creatures crossing the top remain active.
 
-A trapped carrier immediately drops its treasure onto the safe surface above its body. Crossing that surface collects the treasure. If the treasure remains there when the tile reforms and releases its carrier, that creature automatically reclaims it.
+A trapped carrier immediately drops its treasure as a visible pickup onto the safe surface above its body. Crossing that surface collects the treasure. If the treasure remains there when the tile reforms and releases its carrier, that creature automatically reclaims it, concealing it again.
 
 ### Scoring
 

@@ -84,7 +84,7 @@ Difficulty rises in waves. Introduce a new challenge in a readable situation, de
 
 The scanner helps locate remaining treasure, including treasure currently carried by a creature. The player activates a pulse with a dedicated input while continuing to move. Each pulse starts a short cooldown, and scan readiness is clearly indicated.
 
-A successful pulse reports treasure locations at the time of scanning. Interference can cause a pulse to fail, producing an unmistakable failure cue and no treasure locations while using the normal cooldown. The display distinguishes a successful reading from interference. The player must still reach and collect every treasure to reveal the exit.
+A successful pulse reports treasure locations at the time of scanning. Carried treasure is concealed, and a successful ping highlights its carrier when the pulse reaches the creature. This highlight provides the player's only direct confirmation of a concealed treasure before it is dropped. Interference can cause a pulse to fail, producing an unmistakable failure cue and no treasure locations or carrier highlights while using the normal cooldown. The display distinguishes a successful reading from interference. The player must still reach and collect every treasure to reveal the exit.
 
 ### Dropped Treasure
 

@@ -48,7 +48,11 @@ Juno appears through short, skippable radio exchanges between worlds. Her messag
 
 Local creatures have moved into abandoned outposts and treat them as their territory. They hoard interesting objects and chase Finn as an intruder. Their nests, collected scraps, and use of former human spaces convey their place in the environment.
 
-Expressive behavior supports the playful tone while their pursuit remains dangerous under the established gameplay rules. A creature carrying a priceless relic can look possessive or pleased with its find, making treasure recovery feel like part of the ongoing chase. Creature designs can reflect the worlds they inhabit, with behavior and visual clarity developed alongside level content.
+When a creature picks up a relic or treasure, the object disappears from view and is concealed while carried. A successful scanner ping highlights a treasure-carrying creature when the pulse reaches it, providing the player's only direct confirmation of a concealed treasure before it is dropped. Creature expressions and carrying animations should preserve that uncertainty.
+
+The concealment can suit each creature's design. A creature might swallow the relic and spit it back up when trapped, tuck it into a pack, or hide it beneath its fur. These are possible visual explanations for the same carrying rule. When trapped, the creature immediately releases its treasure as a visible pickup on the safe surface above its body. If it reclaims the treasure upon escape, the object becomes concealed again.
+
+Expressive behavior supports the playful tone while pursuit remains dangerous under the established gameplay rules. Creature designs can reflect the worlds they inhabit, with behavior and visual clarity developed alongside level content.
 
 ## Narrative
 
