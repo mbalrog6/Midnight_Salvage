@@ -2,7 +2,7 @@
 
 [Back to the GDD index](README.md)
 
-Status — Draft; reference image files pending
+Status — Draft
 
 ## Character Summary
 
@@ -14,13 +14,13 @@ Finn Mercer is the working name of the single playable protagonist, a young adul
 
 Reference selected — the corrected front, side, and back sheet with the scanner visible in the side view and its rear casing visible in the back view.
 
-Image attachment pending. Embed the original corrected sheet here once its file is available in the repository.
+![Finn Mercer corrected front, right-side, and back turnaround](assets/finn-mercer/turnaround.png)
 
 ### Hero Pose and Face Close-Up
 
 Reference selected — the latest expanded sheet, with the three turnaround views above a full-body hero stance and a facial close-up.
 
-Image attachment pending. Embed the original expanded sheet here once its file is available in the repository.
+![Finn Mercer concept sheet with turnaround, hero pose, and face close-up](assets/finn-mercer/concept-sheet.png)
 
 ## Style and Shape Language
 
@@ -89,7 +89,6 @@ These are animation-direction notes derived from the character concept. Detailed
 
 ## Production Follow-Up
 
-- Attach the corrected turnaround and expanded concept sheet as repository assets.
 - Establish a sprite-scale proportion guide and test silhouette readability against the dusty frontier environment.
 - Define animation poses, directional tool presentation, and reduced-detail equipment treatment for gameplay.
 - Finalize the backpack emblem and any other recurring personal markings with the art direction.
