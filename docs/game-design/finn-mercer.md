@@ -10,15 +10,21 @@ Finn Mercer is the working name of the single playable protagonist, a young adul
 
 ## Visual References
 
+### Single Pose
+
+Full-body reference showing Finn's outfit, backpack, scanner, and melting gun seated barrel-down in its holster.
+
+![Finn Mercer full-body single pose with corrected holstered melting gun](assets/finn-mercer/single-pose.png)
+
 ### Corrected Turnaround
 
-Reference selected — the corrected front, side, and back sheet with the scanner visible in the side view and its rear casing visible in the back view.
+Reference selected — the corrected front, side, and back sheet with the melting gun seated barrel-down, its grip oriented rearward, and the scanner's rear casing visible in the back view.
 
 ![Finn Mercer corrected front, right-side, and back turnaround](assets/finn-mercer/turnaround.png)
 
 ### Hero Pose and Face Close-Up
 
-Reference selected — the latest expanded sheet, with the three turnaround views above a full-body hero stance and a facial close-up.
+Reference selected — the updated expanded sheet, with the corrected turnaround above a full-body hero stance and a facial close-up.
 
 ![Finn Mercer concept sheet with turnaround, hero pose, and face close-up](assets/finn-mercer/concept-sheet.png)
 
@@ -49,7 +55,7 @@ The design combines familiar expedition clothing with compact near-future equipm
 
 ## Equipment
 
-- **Melting gun** — compact science-fiction tool with a warm orange emitter, carried in a holster on Finn's anatomical left hip. The expanded hero pose shows it drawn in his left hand, with the holster empty.
+- **Melting gun** — compact science-fiction tool with a warm orange emitter, carried in a holster on Finn's anatomical left hip. When stowed, its barrel points down inside the holster, with the grip exposed above the opening and oriented toward his back. The expanded hero pose shows it drawn in his left hand, with the holster empty.
 - **Scanner** — compact handheld instrument with a cyan-blue display and yellow-orange casing accents, secured on Finn's anatomical right hip. It detects concealed treasure carriers through successful scanner pings.
 - **Relic backpack** — practical brown expedition pack with a flap closure, buckles, side pockets, and room for recovered relics and treasure.
 - **Supporting pack details** — rolled paper and a small emblem help communicate fieldwork and exploration. Their exact narrative meaning remains open.
