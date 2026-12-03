@@ -87,7 +87,9 @@ If a lethal event and exit crossing occur simultaneously, death takes priority. 
 
 Contact with an active creature kills the player. The safe top of a trapped creature supports traversal, while another active creature crossing that surface remains lethal.
 
-Landing after descending more than eight tile heights is fatal. Descending eight tile heights or less is safe. Measure the descent from the start of the fall, or from a jump's apex, to the landing surface. Successfully grabbing a ladder or suspended line arrests the fall and resets its distance. Landing on a trapped creature uses the same distance rule.
+For the player, landing after descending more than eight tile heights is fatal. Descending eight tile heights or less is safe. Measure the descent from the start of the fall, or from a jump's apex, to the landing surface. Successfully grabbing a ladder or suspended line arrests the fall and resets its distance. Landing on a trapped creature uses the same distance rule.
+
+Creatures survive landing after a fall of any distance. If the descent exceeds the player's maximum safe fall distance, currently eight tile heights, the creature is stunned on landing. Falls of eight tile heights or less do not cause a fall stun. The initial stun duration is one second, to be tuned during prototyping and playtesting. The stun threshold follows the player's safe-fall threshold if that value changes.
 
 Death costs one life and restores the current level to its initial state, including player and creature positions, treasure, tiles, and the unrevealed exit. Score returns to the value recorded on entering that level. Previously completed levels remain saved. With lives remaining, the automatic retry follows the [approved death and retry rules](core-loop.md#death-and-automatic-retry).
 

@@ -47,6 +47,8 @@ Use short contextual prompts and readable situations to introduce each featured 
 
 The opening set uses one consistent pursuer type. It runs along ground, climbs ladders, traverses suspended lines, and drops from edges. Its navigation follows walking routes and falls, giving Finn opportunities to change the chase through jumps across gaps.
 
+Creatures survive any fall distance. Landing after a fall exceeding the player's maximum safe distance, currently eight tile heights, stuns the creature for an initial one second. Tune this duration during prototyping and playtesting using the [fall rules](gameplay.md#death-and-falling).
+
 It uses the established one-treasure carrying limit, concealment, scanner highlighting, trapping, crossing, and treasure-reclaim rules. Its visual species design and detailed navigation behavior will be developed during prototyping. Starting placements should support the featured lesson and keep treasure carriers reachable for recovery.
 
 ### World Identity
