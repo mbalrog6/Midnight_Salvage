@@ -12,6 +12,7 @@ This index connects the pages that together form the Game Design Document.
 - [Gameplay](gameplay.md)
 - [World and Story](world-and-story.md)
 - [Finn Mercer — Character Design](finn-mercer.md)
+- [Juno Vale — Character Design](juno-vale.md)
 - [Levels and Content](levels-and-content.md)
 - [Art and Audio](art-and-audio.md)
 - [Interface and Accessibility](interface-and-accessibility.md)
